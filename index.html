@@ -1,11 +1,418 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>GitHub Pages Test</title>
-  </head>
-  <body>
-    <p>Hello from my GitHub Pages site.</p>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All About Hamburgers</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="90">🍔</text></svg>' />
+</head>
+<body>
+  <header>
+    <h1>🍔 All About Hamburgers</h1>
+    <p>The tasty story behind the world's favorite sandwich</p>
+  </header>
+
+  <nav>
+    <a class="home" href="index.html">Home</a>
+    <a href="meet.html">Meet the Burger</a>
+    <a href="origins.html">Origins</a>
+    <a href="invented.html">Who Invented It?</a>
+    <a href="popular.html">Popularity</a>
+    <a href="today.html">Today</a>
+    <a href="delicious.html">A Delicious Burger</a>
+    <a href="how.html">How I Created It</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <span class="sparkle">✦</span>
+      <span class="sparkle">✦</span>
+      <span class="sparkle">✦</span>
+      <span class="sparkle">✦</span>
+      <p class="hero-kicker">A tasty tale, from bun to patty</p>
+      <h2 class="hero-title">The Delicious Story <span class="script">of the</span> Hamburger</h2>
+      <p class="hero-sub">A hamburger is a patty of ground beef cooked and served between two halves of a bun. It's simple, delicious, and eaten all over the world. Come along and discover how it became the world's favorite sandwich!</p>
+      <a class="hero-cta" href="meet.html">Explore the Story</a>
+      <div class="hero-frame">
+        <img class="hero-img" src="images/hero-burger.jpg" alt="A delicious hamburger" />
+      </div>
+      <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,64 C240,96 480,30 720,44 C960,58 1200,88 1440,52 L1440,90 L0,90 Z" fill="#fff7f2"></path>
+      </svg>
+    </section>
+
+    <div class="cards">
+      <a class="card" href="meet.html">
+        <span class="card-img"><img loading="lazy" src="images/meet-burger.jpg" alt="A delicious hamburger" /></span>
+        <div class="card-body">
+          <h3>Meet the Burger</h3>
+          <p>What exactly is a hamburger?</p>
+          <span class="go">Read more &rarr;</span>
+        </div>
+      </a>
+
+      <a class="card" href="origins.html">
+        <span class="card-img"><img loading="lazy" src="images/steak.jpg" alt="A hamburg steak served on a plate" /></span>
+        <div class="card-body">
+          <h3>Where Did Hamburgers Come From?</h3>
+          <p>From Hamburg steak to the modern burger.</p>
+          <span class="go">Read more &rarr;</span>
+        </div>
+      </a>
+
+      <a class="card" href="invented.html">
+        <span class="card-img"><img loading="lazy" src="images/invented-burger.jpg" alt="A hamburger" /></span>
+        <div class="card-body">
+          <h3>Who Invented It?</h3>
+          <p>Many people claim to be the inventor. Who really did it?</p>
+          <span class="go">Read more &rarr;</span>
+        </div>
+      </a>
+
+      <a class="card" href="popular.html">
+        <span class="card-img"><img loading="lazy" src="images/popular-burger.jpg" alt="A popular hamburger" /></span>
+        <div class="card-body">
+          <h3>How Did They Become So Popular?</h3>
+          <p>Why the whole world fell for the hamburger.</p>
+          <span class="go">Read more &rarr;</span>
+        </div>
+      </a>
+
+      <a class="card" href="today.html">
+        <span class="card-img"><img loading="lazy" src="images/today-burger.jpg" alt="A hamburger with fries" /></span>
+        <div class="card-body">
+          <h3>Hamburgers Today</h3>
+          <p>All the kinds of burgers and toppings you can find.</p>
+          <span class="go">Read more &rarr;</span>
+        </div>
+      </a>
+
+      <a class="card" href="delicious.html">
+        <span class="card-img"><img loading="lazy" src="images/delicious-burger.jpg" alt="A delicious gourmet burger" /></span>
+        <div class="card-body">
+          <h3>What Makes a Delicious Hamburger?</h3>
+          <p>The secret ingredients of the perfect burger.</p>
+          <span class="go">Read more &rarr;</span>
+        </div>
+      </a>
+
+      <a class="card" href="how.html">
+        <span class="card-img"><img loading="lazy" src="images/how-site.jpg" alt="A computer showing the hamburger website" /></span>
+        <div class="card-body">
+          <h3>How I Created This Website</h3>
+          <p>Built with opencode, without writing a single line of code.</p>
+          <span class="go">Read more &rarr;</span>
+        </div>
+      </a>
+    </div>
+
+    <section class="timeline-section reveal">
+      <h2>📜 Hamburger History</h2>
+      <p class="section-sub">It all began in Hamburg, Germany, where cooks made a seasoned, minced-beef steak called <em>Hamburg steak</em>. German immigrants brought it to America in the 1800s, and clever vendors slipped the patty into a bun — then the whole world fell in love!</p>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-dot">🥩</div>
+          <div class="tl-card">
+            <span class="tl-year">1880s</span>
+            <h3>Hamburg steak arrives</h3>
+            <p>German immigrants brought their seasoned, minced-beef "Hamburg steak" to the United States, and restaurants began serving it.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot">🧑‍🍳</div>
+          <div class="tl-card">
+            <span class="tl-year">1885</span>
+            <h3>The first claims</h3>
+            <p>Charlie Nagreen sold a beef patty between two slices of bread at a fair in Wisconsin — and the Menches brothers made a similar claim in Ohio the same year.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot">🎡</div>
+          <div class="tl-card">
+            <span class="tl-year">Early 1900s</span>
+            <h3>A fairground star</h3>
+            <p>Burgers became a hit at fairs and diners, and the 1904 St. Louis World's Fair helped make them famous all across the country.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot">🏰</div>
+          <div class="tl-card">
+            <span class="tl-year">1920s</span>
+            <h3>The first burger chain</h3>
+            <p>White Castle opened in 1921 in Wichita, Kansas, selling small five-cent burgers — the world's very first fast-food hamburger chain.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot">🍟</div>
+          <div class="tl-card">
+            <span class="tl-year">1950s</span>
+            <h3>Golden arches and drive-ins</h3>
+            <p>McDonald's began franchising in 1955, turning the hamburger into an American icon served with fries at drive-ins everywhere.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot">🌍</div>
+          <div class="tl-card">
+            <span class="tl-year">Today</span>
+            <h3>A worldwide favorite</h3>
+            <p>Burgers now come in every style — smash burgers, plant-based patties, gourmet toppings and local flavours around the globe.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ingredients-section reveal">
+      <h2>🧅 Hamburger Ingredients</h2>
+      <p class="section-sub">Every great burger is built from simple, tasty parts. Hover or tap each ingredient to find it in the burger!</p>
+      <div class="ingredients-wrap">
+        <div class="burger-diagram">
+          <div class="diagram-stack">
+            <div class="d-layer d-bun-top" data-part="bun">
+              <span class="sesame s1"></span>
+              <span class="sesame s2"></span>
+              <span class="sesame s3"></span>
+              <span class="sesame s4"></span>
+              <span class="sesame s5"></span>
+            </div>
+            <div class="d-layer d-sauce" data-part="sauce"></div>
+            <div class="d-layer d-lettuce" data-part="lettuce"></div>
+            <div class="d-layer d-tomato" data-part="tomato"></div>
+            <div class="d-layer d-onion" data-part="onion"></div>
+            <div class="d-layer d-pickles" data-part="pickles"></div>
+            <div class="d-layer d-cheese" data-part="cheese"></div>
+            <div class="d-layer d-patty" data-part="patty"></div>
+            <div class="d-layer d-bun-bottom" data-part="bun"></div>
+          </div>
+        </div>
+        <ol class="ingredient-list">
+          <li><button type="button" data-part="bun"><span>🍞 The Bun</span><small>Soft and lightly toasted — it holds everything together.</small></button></li>
+          <li><button type="button" data-part="patty"><span>🥩 The Patty</span><small>Juicy, well-seasoned ground meat cooked just right.</small></button></li>
+          <li><button type="button" data-part="cheese"><span>🧀 Cheese</span><small>Melts over the hot patty for a creamy, savoury layer.</small></button></li>
+          <li><button type="button" data-part="lettuce"><span>🥬 Lettuce</span><small>Adds a fresh, crunchy green layer.</small></button></li>
+          <li><button type="button" data-part="tomato"><span>🍅 Tomato</span><small>Sweet and juicy for a little extra taste.</small></button></li>
+          <li><button type="button" data-part="onion"><span>🧅 Onion</span><small>A sharp, zingy kick.</small></button></li>
+          <li><button type="button" data-part="pickles"><span>🥒 Pickles</span><small>Tangy and crunchy — a burger classic.</small></button></li>
+          <li><button type="button" data-part="sauce"><span>🥫 Sauces</span><small>Ketchup, mustard, mayo or BBQ tie the flavours together.</small></button></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="delicious-section reveal">
+      <h2>👨‍🍳 What Makes a Delicious Hamburger?</h2>
+      <p class="section-sub">The best burgers aren't magic — they're built from the right parts, in the right balance.</p>
+      <div class="delicious-grid">
+        <div class="delicious-card reveal">
+          <span class="delicious-emoji">🍞</span>
+          <h3>A Good Bun</h3>
+          <p>Soft, fresh and lightly toasted so it never goes soggy.</p>
+        </div>
+        <div class="delicious-card reveal">
+          <span class="delicious-emoji">🥩</span>
+          <h3>A Juicy Patty</h3>
+          <p>Well-seasoned and cooked just right — tender in the middle.</p>
+        </div>
+        <div class="delicious-card reveal">
+          <span class="delicious-emoji">🧀</span>
+          <h3>Melted Cheese</h3>
+          <p>Creamy and gooey, it brings every layer together.</p>
+        </div>
+        <div class="delicious-card reveal">
+          <span class="delicious-emoji">🥬</span>
+          <h3>Fresh Toppings</h3>
+          <p>Crisp lettuce, tomato, onion and pickles for crunch and freshness.</p>
+        </div>
+        <div class="delicious-card reveal">
+          <span class="delicious-emoji">🥫</span>
+          <h3>Tasty Sauces</h3>
+          <p>A little ketchup, mustard, mayo or BBQ goes a long way.</p>
+        </div>
+        <div class="delicious-card reveal">
+          <span class="delicious-emoji">⚖️</span>
+          <h3>Balance &amp; Texture</h3>
+          <p>Crunchy, soft and juicy — salty, savoury, tangy and sweet in the perfect mix.</p>
+        </div>
+      </div>
+      <p style="margin-top: 1.6rem;"><a href="delicious.html">Read more about delicious burgers &rarr;</a></p>
+    </section>
+
+    <section class="fact-section reveal">
+      <h2>🍔 Did You Know?</h2>
+      <div class="fact-card" id="fact-card">
+        <p id="fact-text">The hamburger gets its name from Hamburg, Germany — not from ham!</p>
+        <button type="button" class="fact-btn" id="fact-btn">Another Fact &rarr;</button>
+      </div>
+    </section>
+
+    <section class="builder-section reveal">
+      <h2>🍔 Build Your Burger</h2>
+      <p style="max-width: 60ch; margin: 0 auto;">Pick your ingredients, then press the button to build your very own burger!</p>
+      <div class="builder-wrap">
+        <div class="burger-stage">
+          <div class="burger-stack" id="burger-stack" data-bun="classic" data-patty="beef" data-cheese="on" data-sauce="ketchup">
+            <div class="b-layer bun-top">
+              <span class="sesame s1"></span>
+              <span class="sesame s2"></span>
+              <span class="sesame s3"></span>
+              <span class="sesame s4"></span>
+              <span class="sesame s5"></span>
+            </div>
+            <div class="b-layer sauce"></div>
+            <div class="b-layer topping on" data-topping="lettuce"></div>
+            <div class="b-layer topping" data-topping="tomato"></div>
+            <div class="b-layer topping" data-topping="pickle"></div>
+            <div class="b-layer topping" data-topping="onion"></div>
+            <div class="b-layer cheese"></div>
+            <div class="b-layer patty"></div>
+            <div class="b-layer bun-bottom"></div>
+          </div>
+          <p class="build-msg" id="build-msg">Choose your ingredients, then press Build My Burger!</p>
+        </div>
+        <div class="builder-controls">
+          <fieldset>
+            <legend>Bun</legend>
+            <button type="button" class="opt picked" data-group="bun" data-value="classic">Classic</button>
+            <button type="button" class="opt" data-group="bun" data-value="brioche">Brioche</button>
+            <button type="button" class="opt" data-group="bun" data-value="wheat">Whole Wheat</button>
+          </fieldset>
+          <fieldset>
+            <legend>Patty</legend>
+            <button type="button" class="opt picked" data-group="patty" data-value="beef">Beef</button>
+            <button type="button" class="opt" data-group="patty" data-value="chicken">Chicken</button>
+            <button type="button" class="opt" data-group="patty" data-value="veggie">Veggie</button>
+          </fieldset>
+          <fieldset>
+            <legend>Cheese</legend>
+            <button type="button" class="opt picked" data-group="cheese" data-value="on">Melted Cheese</button>
+            <button type="button" class="opt" data-group="cheese" data-value="off">No Cheese</button>
+          </fieldset>
+          <fieldset>
+            <legend>Toppings</legend>
+            <button type="button" class="opt picked" data-group="topping" data-value="lettuce">Lettuce</button>
+            <button type="button" class="opt" data-group="topping" data-value="tomato">Tomato</button>
+            <button type="button" class="opt" data-group="topping" data-value="pickle">Pickles</button>
+            <button type="button" class="opt" data-group="topping" data-value="onion">Onions</button>
+          </fieldset>
+          <fieldset>
+            <legend>Sauce</legend>
+            <button type="button" class="opt picked" data-group="sauce" data-value="ketchup">Ketchup</button>
+            <button type="button" class="opt" data-group="sauce" data-value="mustard">Mustard</button>
+            <button type="button" class="opt" data-group="sauce" data-value="bbq">BBQ</button>
+            <button type="button" class="opt" data-group="sauce" data-value="none">No Sauce</button>
+          </fieldset>
+          <div class="build-row">
+            <button type="button" class="build-btn" id="build-btn">Build My Burger!</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="world-section reveal">
+      <h2>🌎 Burgers Around the World</h2>
+      <div class="world-grid">
+        <div class="world-card reveal">
+          <span class="world-flag">🇺🇸</span>
+          <span class="world-img"><img loading="lazy" src="images/meet-burger.jpg" alt="A classic American cheeseburger" /></span>
+          <div class="world-body">
+            <h3>United States</h3>
+            <p class="world-name">The Classic Cheeseburger</p>
+            <p>A beef patty topped with melted cheese, lettuce, tomato and pickles — the style that started it all.</p>
+          </div>
+        </div>
+        <div class="world-card reveal">
+          <span class="world-flag">🇩🇪</span>
+          <span class="world-img"><img loading="lazy" src="images/steak.jpg" alt="A Hamburg steak served on a plate" /></span>
+          <div class="world-body">
+            <h3>Germany</h3>
+            <p class="world-name">Hamburg Steak</p>
+            <p>Seasoned minced beef from Hamburg — the patty that inspired the hamburger before it ever met a bun.</p>
+          </div>
+        </div>
+        <div class="world-card reveal">
+          <span class="world-flag">🇯🇵</span>
+          <span class="world-img"><img loading="lazy" src="images/today-burger.jpg" alt="A teriyaki-style burger" /></span>
+          <div class="world-body">
+            <h3>Japan</h3>
+            <p class="world-name">Teriyaki Burger</p>
+            <p>A patty glazed with sweet teriyaki sauce, introduced by Mos Burger in 1973.</p>
+          </div>
+        </div>
+        <div class="world-card reveal">
+          <span class="world-flag">🇮🇳</span>
+          <span class="world-img"><img loading="lazy" src="images/invented-burger.jpg" alt="An aloo tikki-style veggie burger" /></span>
+          <div class="world-body">
+            <h3>India</h3>
+            <p class="world-name">Aloo Tikki Burger</p>
+            <p>A spicy potato-patty burger, made famous by McDonald's McAloo Tikki in 1998.</p>
+          </div>
+        </div>
+        <div class="world-card reveal">
+          <span class="world-flag">🇦🇺</span>
+          <span class="world-img"><img loading="lazy" src="images/popular-burger.jpg" alt="An Australian burger with the lot" /></span>
+          <div class="world-body">
+            <h3>Australia</h3>
+            <p class="world-name">The Works Burger</p>
+            <p>The "burger with the lot" — topped with a fried egg, beetroot and a slice of pineapple.</p>
+          </div>
+        </div>
+        <div class="world-card reveal">
+          <span class="world-flag">🇲🇽</span>
+          <span class="world-img"><img loading="lazy" src="images/delicious-burger.jpg" alt="A burger with guacamole and jalapeños" /></span>
+          <div class="world-body">
+            <h3>Mexico</h3>
+            <p class="world-name">Guacamole Burger</p>
+            <p>A juicy burger piled with fresh guacamole, jalapeños and a dash of spicy salsa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section reveal">
+      <h2>📸 Burger Gallery</h2>
+      <div class="gallery">
+        <button type="button" class="g-item g-tall reveal" aria-label="View a delicious hamburger">
+          <img loading="lazy" src="images/hero-burger.jpg" alt="A delicious hamburger" />
+          <span class="g-tag">Classic</span>
+        </button>
+        <button type="button" class="g-item reveal" aria-label="View a hamburg steak">
+          <img loading="lazy" src="images/steak.jpg" alt="A hamburg steak served on a plate" />
+          <span class="g-tag">Hamburg Steak</span>
+        </button>
+        <button type="button" class="g-item reveal" aria-label="View a cheeseburger">
+          <img loading="lazy" src="images/meet-burger.jpg" alt="A delicious cheeseburger" />
+          <span class="g-tag">Cheeseburger</span>
+        </button>
+        <button type="button" class="g-item g-wide reveal" aria-label="View a gourmet burger">
+          <img loading="lazy" src="images/delicious-burger.jpg" alt="A delicious gourmet burger" />
+          <span class="g-tag">Gourmet</span>
+        </button>
+        <button type="button" class="g-item g-tall reveal" aria-label="View a loaded burger">
+          <img loading="lazy" src="images/today-burger.jpg" alt="A loaded hamburger with fries" />
+          <span class="g-tag">Loaded</span>
+        </button>
+        <button type="button" class="g-item reveal" aria-label="View a fast-food burger">
+          <img loading="lazy" src="images/invented-burger.jpg" alt="A classic fast-food hamburger" />
+          <span class="g-tag">Fast Food</span>
+        </button>
+        <button type="button" class="g-item reveal" aria-label="View a burger with fries">
+          <img loading="lazy" src="images/popular-burger.jpg" alt="A popular hamburger with fries" />
+          <span class="g-tag">Popular</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="cta-section reveal">
+      <h2>Ready to Discover the Burger's Story? 🍔</h2>
+      <p>Explore the history, discover the facts, and learn what makes a delicious hamburger.</p>
+      <a class="hero-cta" href="origins.html">Start Exploring &rarr;</a>
+    </section>
+  </main>
+
+  <footer>
+    <p class="footer-script">Amber Lee</p>
+    <p>Enjoy your burger! &copy; The Hamburg Steak to the Hamburger Story</p>
+    <p>Made with love <span class="love">&hearts;</span></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
 </html>
